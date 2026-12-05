@@ -1,8 +1,8 @@
 # gist604b-python-fa26
 
-**Student:** Liz Fellinger
-**Course:** GIST 604B – Open Source GIS
-**Module:** Module 3 - Python GIS and Containerization
+**Student:** Liz Fellinger  
+**Course:** GIST 604B – Open Source GIS  
+**Module:** Module 3 - Python GIS and Containerization  
 **University of Arizona**
 
 ## Project Description
